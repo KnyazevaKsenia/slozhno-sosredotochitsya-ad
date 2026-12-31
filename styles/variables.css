@@ -1,4 +1,31 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+:root {
+  color-scheme: dark;
+  --bg: #000028;
+  --cover: url('../images/cover-image-dark.png');
+  --text: #f1b2ce;
+  --lead: #db00ff;
+  --accent-color: #ff0070;
+  --heading: var(--accent-color);
+  --caption: var(--bg);
+  --hover: rgb(255 0 112 / 40%);
+  --rec: flex;
+  --gutter: 10px;
+  --section-gap: 50px;
+  --content-space: 40px;
+  --column: 1fr;
+}
+
+@media (width >= 768px) {
+  :root {
+    --gutter: 20px;
+    --section-gap: 80px;
+    --content-space: 60px;
+    --column: 1fr 2fr;
+  }
+}
+
+@media (width >= 1024px) {
+  :root {
+    --column: calc((100% - 40px) / 3) 1fr;
+  }
+}
